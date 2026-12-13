@@ -1428,3 +1428,58 @@ footer {
   .timeline::before { left: 13px; }
   .timeline-marker { width: 28px; height: 28px; }
 }
+
+
+/* ============================================================
+   TEMA AZUL-MARINHO (sobrescreve as cores do tema claro)
+   ============================================================ */
+:root {
+  --bg:          #0a1428;
+  --bg-alt:      #0d1a33;
+  --white:       #12213f;   /* superficie dos cards */
+  --text:        #e6edf8;
+  --text-muted:  #94a6c4;
+  --border:      #1e3358;
+
+  --orange:      #38bdf8;   /* destaque principal: azul claro */
+  --orange-light:rgba(56,189,248,0.12);
+  --pink:        #3b82f6;
+  --purple:      #6366f1;
+  --purple-light:rgba(99,102,241,0.14);
+  --blue:        #60a5fa;
+  --blue-light:  rgba(96,165,250,0.12);
+  --green-light: rgba(16,185,129,0.12);
+  --pink-light:  rgba(59,130,246,0.12);
+  --yellow-light:rgba(245,158,11,0.12);
+  --red-light:   rgba(239,68,68,0.12);
+
+  --shadow-sm:  0 1px 3px rgba(0,0,0,.35);
+  --shadow-md:  0 4px 16px rgba(0,0,0,.35);
+  --shadow-lg:  0 10px 40px rgba(0,0,0,.45);
+  --shadow-xl:  0 20px 60px rgba(0,0,0,.5);
+  color-scheme: dark;
+}
+#navbar.scrolled { background: rgba(10,20,40,0.88); }
+.btn-primary, .hcard-avatar, .nav-links a.nav-cta:hover { color: #fff; }
+.btn-primary { box-shadow: 0 4px 20px rgba(56,189,248,0.3); }
+.btn-primary:hover { box-shadow: 0 8px 28px rgba(56,189,248,0.45); }
+.blob-1 { background: radial-gradient(circle, #38bdf8, #2563eb); }
+.blob-2 { background: radial-gradient(circle, #6366f1, #1e40af); }
+.blob-3 { background: radial-gradient(circle, #22d3ee, #3b82f6); }
+.info-card--orange { border-color: rgba(56,189,248,0.2); }
+.info-card--purple { border-color: rgba(99,102,241,0.2); }
+.timeline-marker.marker-orange .marker-ring { box-shadow: 0 0 0 4px rgba(56,189,248,0.2); }
+.contact-card--github:hover { border-color: var(--text); }
+.skill-emoji { width: 20px; text-align: center; font-size: 16px; line-height: 20px; }
+
+/* Repositorios */
+.repo-group-title { margin: 2.5rem 0 1rem; font-size: 1rem; color: var(--text-muted); font-weight: 600; }
+.repos-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.9rem; }
+.repo-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem 1.1rem; transition: border-color .2s, transform .2s; }
+.repo-item:hover { border-color: var(--orange); transform: translateY(-2px); }
+.repo-item h4 { font-size: 0.95rem; margin-bottom: .3rem; display: flex; justify-content: space-between; gap: .5rem; align-items: baseline; }
+.repo-item h4 a { color: var(--text); text-decoration: none; }
+.repo-item h4 a:hover { color: var(--orange); }
+.repo-item p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; }
+.repo-lang { font-size: 0.72rem; color: var(--orange); white-space: nowrap; font-weight: 600; }
+.repo-priv { font-size: 0.7rem; color: var(--text-muted); border: 1px solid var(--border); border-radius: 99px; padding: 0 .45rem; margin-left: .3rem; }.repo-item h4 > :first-child { min-width: 0; overflow-wrap: anywhere; }

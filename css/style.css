@@ -1470,7 +1470,7 @@ footer {
 .info-card--purple { border-color: rgba(99,102,241,0.2); }
 .timeline-marker.marker-orange .marker-ring { box-shadow: 0 0 0 4px rgba(56,189,248,0.2); }
 .contact-card--github:hover { border-color: var(--text); }
-.skill-emoji { width: 20px; text-align: center; font-size: 16px; line-height: 20px; }
+
 
 /* Repositorios */
 .repo-group-title { margin: 2.5rem 0 1rem; font-size: 1rem; color: var(--text-muted); font-weight: 600; }
@@ -1483,3 +1483,16 @@ footer {
 .repo-item p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; }
 .repo-lang { font-size: 0.72rem; color: var(--orange); white-space: nowrap; font-weight: 600; }
 .repo-priv { font-size: 0.7rem; color: var(--text-muted); border: 1px solid var(--border); border-radius: 99px; padding: 0 .45rem; margin-left: .3rem; }.repo-item h4 > :first-child { min-width: 0; overflow-wrap: anywhere; }
+
+/* Icones SVG */
+.ic { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -0.18em; flex-shrink: 0; }
+.proj-icon .ic, .info-card-icon .ic, .edu-icon .ic, .contact-card-icon .ic, .repo-group-title .ic, .skill-svg .ic { color: var(--orange); }
+.proj-icon .ic { width: 22px; height: 22px; }
+.info-card-icon .ic, .contact-card-icon .ic { width: 24px; height: 24px; display: block; }
+.edu-icon .ic { width: 30px; height: 30px; display: block; }
+.repo-group-title .ic { margin-right: .35rem; }
+.skill-svg { display: inline-flex; width: 20px; height: 20px; align-items: center; justify-content: center; }
+.skill-svg .ic { width: 18px; height: 18px; }
+.hrmj-logo-heart .ic { color: #fff; width: 14px; height: 14px; }
+.hrmj-card-icon .ic { color: #1d4ed8; width: 13px; height: 13px; }
+.contact-arrow .ic { display: block; }
